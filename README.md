@@ -34,9 +34,9 @@ Pushing to `master` deploys to Vercel. Run `npm run deploy` to update GitHub Pag
 
 To take real orders you would need to connect the cart to an ordering or payment service.
 
-## Early prototype
+## Earlier version
 
-`dolce-static/` holds the first plain HTML sketch of the idea. It is unfinished, is not part of the website and is kept only for reference.
+The first plain HTML sketch of the idea (2023) is unfinished and is no longer part of this branch. It is kept under the [`html-prototype` tag](https://github.com/Prabhat-codes/dolce/tree/html-prototype).
 
 ## Credits
 
